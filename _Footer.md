@@ -1,0 +1,6 @@
+Tổ chức Wikimedia đánh dấu	
+Xin lưu ý rằng trong trường hợp có bất kỳ sự khác biệt nào về ý nghĩa hoặc cách giải thích giữa bản tiếng Anh gốc của nội dung này và bản dịch, bản tiếng Anh gốc sẽ được ưu tiên.
+Những ngôn ngữ khác:	Deitsch Deutsch Tiếng Anh Tiếng việt Türkçe español français русский العربية हिन्दी සිංහල ไทย မြန်မာဘာသာ
+Như đã nêu trong Chính sách Bảo mật của chúng tôi , Wikimedia tin tưởng mạnh mẽ vào các giá trị của quyền riêng tư và tính minh bạch. Vì vậy, chúng tôi đã tạo Tuyên bố Cookie này như một hướng dẫn tham khảo rõ ràng về việc sử dụng cookie trên các Trang web Wikimedia. Tuyên bố về Cookie này giải thích cách chúng tôi sử dụng cookie (và các công nghệ dữ liệu được lưu trữ cục bộ khác), cách chúng tôi sử dụng cookie của bên thứ ba và cách bạn có thể quản lý các tùy chọn cookie của mình. Để biết thêm thông tin về các thực tiễn bảo mật của chúng tôi, vui lòng truy cập Chính sách Bảo mật của chúng tôi .
+
+Wikimedia Foundation, tổ chức phi lợi nhuận lưu trữ các Trang web Wikimedia, tích cực thu thập một số loại thông tin bằng nhiều loại công nghệ thường được sử dụng. Chúng thường bao gồm pixel theo dõi , JavaScript và nhiều công nghệ "dữ liệu được lưu trữ cục bộ", chẳng hạn như cookie và lưu trữ cục bộ .
